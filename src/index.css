@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  /* Kaca tipis ultra premium */
+  .glass-premium {
+    @apply bg-white/[0.02] backdrop-blur-2xl border border-white/[0.05] shadow-[0_4px_30px_rgba(0,0,0,0.1)];
+  }
+  
+  /* Efek teks gradien yang menyala */
+  .text-gradient-neon {
+    @apply text-transparent bg-clip-text bg-gradient-to-r from-primary via-secondary to-accent;
+  }
+  
+  /* Efek cahaya di belakang teks */
+  .text-glow-premium {
+    text-shadow: 0 0 30px rgba(168, 85, 247, 0.4);
+  }
+}
+
+body {
+  background-color: #010104; 
+  color: #ffffff;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased; /* Teks lebih tajam */
+}
+
+/* Scrollbar Elegan */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #010104;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.1);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255,255,255,0.2);
+}
